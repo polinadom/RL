@@ -1,0 +1,6 @@
+check,n_episodes,n_violations
+success_last_pose_faces_target,108,0
+success_no_earlier_face,108,0
+timeout_never_faces_target,144,0
+flags_and_timeout_step,252,0
+reward_formula,252,0
