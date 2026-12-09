@@ -1,0 +1,7 @@
+{
+  "r_star": 0.8453125,
+  "max_steps_equivalent": 11,
+  "chosen_on": "dev_lab3 (52 episodes, seeds 8-59)",
+  "rule": "max agreement with human majority on dev; ties -> smallest threshold",
+  "dev_agreement": 0.9423
+}
