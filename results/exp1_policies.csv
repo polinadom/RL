@@ -1,0 +1,5 @@
+policy,n,successes,success_rate,sr_lo,sr_hi,fp,fdr,fdr_lo,fdr_hi,fp_with_revisit,p_sr_vs_ppo,p_fdr_vs_ppo
+random,50,27,0.54,0.404,0.67,10,0.37,0.215,0.558,10,0.424,0.549
+sweep,50,20,0.4,0.276,0.538,5,0.25,0.112,0.469,2,0.84,1.0
+ppo_same_seeds,50,22,0.44,0.312,0.577,6,0.273,0.132,0.482,6,,
+ppo_all,152,61,0.401,0.327,0.481,19,0.311,0.209,0.436,19,,
