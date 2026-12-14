@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+# архивы для разметчиков собираются заново и в репозиторий не идут
+annotation/round2/packages/
+data/regenerated/
