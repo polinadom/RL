@@ -1,0 +1,50 @@
+{
+  "agent_id": "ppo_gotolocal_new",
+  "is_original_agent_from_252_episodes": false,
+  "note": "Это новый агент. Весов исходного PPO, которым собраны 252 размеченных эпизода, в репозитории нет. Повторное обучение не воспроизводит те траектории.",
+  "env_id": "BabyAI-GoToLocal-v0",
+  "source_recipe": "k08.ipynb: PPO MlpPolicy, те же гиперпараметры и наблюдение",
+  "train_steps": 300000,
+  "train_seed": 0,
+  "hyperparameters": {
+    "policy": "MlpPolicy",
+    "n_steps": 512,
+    "batch_size": 128,
+    "n_epochs": 6,
+    "learning_rate": 0.0003,
+    "ent_coef": 0.01,
+    "gamma": 0.99,
+    "net_arch": [
+      128,
+      128
+    ],
+    "device": "cpu",
+    "observation": "egocentric 7x7 image/10 + direction one-hot + color/type one-hot",
+    "actions": [
+      0,
+      1,
+      2
+    ],
+    "deterministic_eval": true
+  },
+  "eval_seeds": [
+    1000,
+    1099
+  ],
+  "eval": {
+    "n": 100,
+    "successes": 51,
+    "success_rate": 0.51,
+    "mean_reward": 0.44390624999999995,
+    "mean_steps": 36.06
+  },
+  "train_seconds": 769.2,
+  "weights": "models/ppo_gotolocal_new/ppo_gotolocal_new.zip",
+  "versions": {
+    "python": "3.12.4",
+    "torch": "2.9.1+cpu",
+    "stable_baselines3": "2.9.2",
+    "gymnasium": "1.2.3",
+    "numpy": "1.26.4"
+  }
+}

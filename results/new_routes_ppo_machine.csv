@@ -1,0 +1,10 @@
+label_source,agent,is_original_agent,group,rule,n,successes,tp,fp,fn,fdr,fdr_lo,fdr_hi,recall,recall_lo,recall_hi,e2_recall,same_recall_as_e2
+machine_criterion_v1_not_human,ppo_gotolocal_new,0,ppo_new,E0,50,15,8,7,0,0.467,0.248,0.699,1.0,0.676,1.0,1.0,1
+machine_criterion_v1_not_human,ppo_gotolocal_new,0,ppo_new,E1,50,5,5,0,3,0.0,0.0,0.434,0.625,0.306,0.863,1.0,0
+machine_criterion_v1_not_human,ppo_gotolocal_new,0,ppo_new,E2,50,11,8,3,0,0.273,0.097,0.566,1.0,0.676,1.0,1.0,1
+machine_criterion_v1_not_human,ppo_gotolocal_new,0,ppo_new,E3,50,5,5,0,3,0.0,0.0,0.434,0.625,0.306,0.863,1.0,0
+machine_criterion_v1_not_human,ppo_gotolocal_new,0,ppo_new,E4,50,13,7,6,1,0.462,0.232,0.709,0.875,0.529,0.978,1.0,0
+machine_criterion_v1_not_human,ppo_gotolocal_new,0,ppo_new,raw,50,15,8,7,0,0.467,0.248,0.699,1.0,0.676,1.0,1.0,1
+machine_criterion_v1_not_human,ppo_gotolocal_new,0,ppo_new,kalman,50,14,8,6,0,0.429,0.214,0.674,1.0,0.676,1.0,1.0,1
+machine_criterion_v1_not_human,ppo_gotolocal_new,0,ppo_new,raw+E2,50,11,8,3,0,0.273,0.097,0.566,1.0,0.676,1.0,1.0,1
+machine_criterion_v1_not_human,ppo_gotolocal_new,0,ppo_new,kalman+E2,50,11,8,3,0,0.273,0.097,0.566,1.0,0.676,1.0,1.0,1
